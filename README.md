@@ -1,3 +1,21 @@
+<!-- project-guide -->
+# GhostShield · Touch-signal analysis
+
+[Browse source](https://github.com/PrShivashish/GhostShield/tree/main) · [Commit history](https://github.com/PrShivashish/GhostShield/commits/main/)
+
+Compare the sensor test with the engine and dashboard. Focus on how evidence from a touch event is represented and reviewed.
+
+<details>
+<summary><strong>Follow the implementation</strong></summary>
+
+[test_sensor.py](./test_sensor.py) → [ghostshield_engine.py](./ghostshield_engine.py) → [dashboard.py](./dashboard.py)
+
+</details>
+
+<!-- /project-guide -->
+
+---
+
 <div align="center">
 
 # 🛡️ GhostShield
